@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasan's Personal Website</title>
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f9;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 20px 0;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        img.profile {
+            margin-top: 20px;
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #2c3e50;
+        }
+
+        /* Social Links Styling */
+        .social-links a {
+            font-size: 40px;
+            margin: 15px;
+            color: #2c3e50;
+            transition: transform 0.2s, color 0.3s;
+        }
+
+        .social-links a:hover {
+            transform: scale(1.2);
+            color: #3498db;
+        }
+
+        section {
+            margin: 30px auto;
+            width: 80%;
+            max-width: 600px;
+            text-align: left;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table,
+        th,
+        td {
+            border: 2px solid #2c3e50;
+            padding: 8px;
+            text-align: center;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding: 15px;
+            background: #2c3e50;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Welcome to Hasan's Website</h1>
+        <p>Hi, I'm Hasan. I'm 23 years old.</p>
+    </header>
+
+    <!-- Profile Picture -->
+    <img src="image/hasan1.jpeg" alt="Hasan" class="profile">
+    <img src="image/hasan2.jpeg" alt="Hasan" class="profile">
+    <img src="image/hasan3.jpeg" alt="Hasan" class="profile">
+
+    <!-- Social Media Links -->
+    <div class="social-links">
+        <a href="https://www.facebook.com/Hasan.korkmas.2025" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://www.instagram.com/Korkmashasan" target="_blank"><i class="fab fa-instagram"></i></a>
+    </div>
+
+    <!-- About Section -->
+    <section>
+        <h2>About Me</h2>
+        <p>I am a student who loves learning and growing. This is my first HTML website project!</p>
+
+        <h3>Things about me:</h3>
+        <ol>
+            <li>My life is full of learning</li>
+            <li>I am a student</li>
+        </ol>
+
+        <h3>Details:</h3>
+        <dl>
+            <dt>Life</dt>
+            <dd>Nurse</dd>
+            <dd>Single</dd>
+        </dl>
+
+        <h3>Personal Information</h3>
+        <table>
+            <tr>
+                <th>Age</th>
+                <th>Name</th>
+                <th>Number</th>
+            </tr>
+            <tr>
+                <td>23</td>
+                <td>Hasan</td>
+                <td>07987654</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Hasan | Built with ❤️ using HTML & CSS</p>
+    </footer>
+
+</body>
+
+</html>
